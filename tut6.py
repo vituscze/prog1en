@@ -6,6 +6,26 @@
 
 # A bit of programming at the start: classes
 
+import math
+
+class Point:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+    # Return the distance from this point to the origin.
+    def from_origin(self):
+        return math.sqrt(self.x ** 2 + self.y ** 2)
+
+    # Return true if this point is the origin (0, 0).
+    def is_origin(self):
+        d = self.from_origin()
+        return d == 0
+
+    # Return the distance between this point and another point q.
+    def distance(self, q):
+        return math.sqrt((self.x - q.x) ** 2 + (self.y - q.y) ** 2)
+
 ## Circle Class ##
 
 # Write a class Circle representing a circle in 2 dimensions. The class should support these operations:
@@ -17,8 +37,6 @@
 #     c.circumference() – return the circumference of a circle
 #
 #     c.contains(p) – return true if point p is inside the circle c
-
-import math
 
 class Circle:
     def __init__(self, p, r):
