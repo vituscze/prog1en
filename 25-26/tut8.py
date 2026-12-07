@@ -232,7 +232,7 @@ def get_filtered_tasks(tasks):
 # Don't mix output with reading and processing of the data.
 def print_tasks(tasks):
     # Give the user some pointers as to what the following lines even mean.
-    print('Completed Tasks (sorted by priority):')
+    print('Incomplete Tasks (sorted by priority):')
     for task in tasks:
         print(f'{task.name} (priority {task.priority})')
 
